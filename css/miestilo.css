@@ -1,0 +1,57 @@
+body {
+    background-color: beige;
+}
+
+.imagen_espaciado {
+    margin-left: 200px;
+}
+
+.padding_arriba {
+    padding-top: 100px;
+}
+
+.color_azul {
+    color: #5c99ee;
+    text-decoration: underline;
+}
+
+.color_azuloscuro {
+    color: #344761;
+}
+
+.boton_reproducir {
+    background-color: #5c99ee;
+    color: white;
+    border-radius: 200px;
+    padding-top: 7px;
+
+}
+
+.imagen1 {
+    animation-name: moverImagen;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes moverImagen {
+    0% {
+        transform: translateX(0px) translateY(0px);
+    }
+
+    25% {
+        transform: translateX(0px) translateY(20px);
+    }
+
+    50% {
+        transform: translateX(0px) translateY(0px);
+    }
+
+    75% {
+        transform: translateX(0px) translateY(20px);
+    }
+
+    100% {
+        transform: translateX(0px) translateY(0px);
+    }
+}
